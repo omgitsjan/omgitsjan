@@ -29,4 +29,4 @@ When I'm not coding, you'll find me:
 - **Email**: [mail@janpetry.de](mailto:mail@janpetry.de)
 
 ---
-![Jan's GitHub Stats](https://github-readme-stats.vercel.app/api?username=omgitsjan&show_icons=true&theme=tokyonight)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=omgitsjan&rank_icon=github&show_icons=true&include_all_commits=true&theme=dark_github)](https://github-stats-extended.vercel.app/api?username=omgitsjan&rank_icon=github&show_icons=true&include_all_commits=true&theme=dark_github)

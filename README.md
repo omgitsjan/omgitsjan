@@ -6,12 +6,13 @@ Full Stack Developer | Music Producer | Car Enthusiast
 
 ### 🚀 Currently working on
 - **[Domain Checker](https://domain.jpprofessionals.de)** ([source](https://github.com/JPProfessionals/domain-checker)): open-source domain availability checker. Nuxt 4, DNS-over-HTTPS, no ads.
-- **[Follow Checker](https://github.com/omgitsjan/instagram-follow-checker)**: Chrome extension for mutuals, not following back, and not followed back. Runs locally on your session.
+- **[Follow Checker](https://github.com/omgitsjan/follow-checker)**: Chrome extension for mutuals, not following back, and not followed back. Runs locally on your session.
+- **[CarSpike](https://carspike.app)**: track car costs, mileage and maintenance (Next.js, Supabase). The repo is private.
 - **[Daylify](https://daylify.de)**: community-driven local events and POIs (React Native / Expo). Landing is live; the app repo is private.
-- **Agency work** at [JPProfessionals](https://github.com/JPProfessionals): client sites like [MB Parkett](https://mbparkett.com) (Nuxt) plus private Next.js work (CarSpike, Plutomes).
+- **Agency work** at [JPProfessionals](https://github.com/JPProfessionals): client sites like [MB Parkett](https://mbparkett.com) (Nuxt).
 
 ### ⭐ Open source
-- **[DiscordBotAiStarter](https://github.com/omgitsjan/DiscordBotAiStarter)**: C# / .NET Discord bot starter with OpenAI. Also on [Docker Hub](https://hub.docker.com/r/omgitsjan/discordbotai).
+- **[DiscordBotAiStarter](https://github.com/omgitsjan/DiscordBotAiStarter)**: C# / .NET Discord bot starter with OpenAI.
 
 ### 🛠 Tech Stack
 - **Frontend**: Nuxt, Next.js, React Native (Expo), Tailwind CSS

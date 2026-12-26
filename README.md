@@ -9,7 +9,7 @@ Full Stack Developer | Music Producer | Car Enthusiast
 - **[Follow Checker](https://github.com/omgitsjan/follow-checker)**: Chrome extension for mutuals, not following back, and not followed back. Runs locally on your session.
 - **[CarSpike](https://carspike.app)**: track car costs, mileage and maintenance (Next.js, Supabase). The repo is private.
 - **[Daylify](https://daylify.de)**: community-driven local events and POIs (React Native / Expo). Landing is live; the app repo is private.
-- **Agency work** at [JPProfessionals](https://github.com/JPProfessionals): client sites like [MB Parkett](https://mbparkett.com) (Nuxt).
+- **Agency work** at [JPProfessionals](https://github.com/JPProfessionals): client websites.
 
 ### ⭐ Open source
 - **[DiscordBotAiStarter](https://github.com/omgitsjan/DiscordBotAiStarter)**: C# / .NET Discord bot starter with OpenAI.
